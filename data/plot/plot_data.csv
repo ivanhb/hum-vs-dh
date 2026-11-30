@@ -1,486 +1,451 @@
 citing_group,period,n_references,measure,category,references,percent
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Other SCImago areas,166049.15,18.24
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Medicine,145657.44,16.0
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,ISSN not in SCImago,116562,12.81
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Arts and Humanities,97974.13,10.76
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,"No ISSN (books, chapters, ...)",94823,10.42
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",89713.04,9.86
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Social Sciences,81650.06,8.97
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Psychology,66377.78,7.29
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,Neuroscience,38786.6,4.26
-Humanities only (no DH affinity),1991–1995,910264,cited_scimago_area,"Business, Management and Accounting",12670.8,1.39
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Life & Health Sciences,322261.75,35.4
+Humanities only (no DH affinity),1991–1995,910264,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",175942.5,19.33
+Humanities only (no DH affinity),1991–1995,910264,cited_field,ISSN in neither SCImago nor DOAJ,113062,12.42
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Arts & Humanities,102404.33,11.25
+Humanities only (no DH affinity),1991–1995,910264,cited_field,"No ISSN (books, chapters, ...)",94823,10.42
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Natural Sciences & Mathematics,57185.42,6.28
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Multidisciplinary & General,27050.0,2.97
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Engineering & Technology,10990.92,1.21
+Humanities only (no DH affinity),1991–1995,910264,cited_field,Computer Science,6544.08,0.72
 Humanities only (no DH affinity),1991–1995,910264,cited_dh_level,Mega-journal,40220,4.42
 Humanities only (no DH affinity),1991–1995,910264,cited_dh_level,Marginally,2441,0.27
 Humanities only (no DH affinity),1991–1995,910264,cited_dh_level,Exclusively,38,0.0
 Humanities only (no DH affinity),1991–1995,910264,cited_dh_level,Significantly,27,0.0
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Medicine,243605.05,18.63
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Other SCImago areas,235293.87,17.99
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,ISSN not in SCImago,149262,11.41
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,"No ISSN (books, chapters, ...)",143115,10.94
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Arts and Humanities,134055.48,10.25
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Social Sciences,119327.89,9.12
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",102794.02,7.86
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Psychology,94038.76,7.19
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,Neuroscience,67704.35,5.18
-Humanities only (no DH affinity),1996–2000,1307783,cited_scimago_area,"Business, Management and Accounting",18586.59,1.42
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Life & Health Sciences,483649.88,36.98
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",251353.2,19.22
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,ISSN in neither SCImago nor DOAJ,144971,11.09
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,"No ISSN (books, chapters, ...)",143115,10.94
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Arts & Humanities,140563.28,10.75
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Natural Sciences & Mathematics,84335.78,6.45
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Multidisciplinary & General,31902.58,2.44
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Engineering & Technology,16968.7,1.3
+Humanities only (no DH affinity),1996–2000,1307783,cited_field,Computer Science,10923.57,0.84
 Humanities only (no DH affinity),1996–2000,1307783,cited_dh_level,Mega-journal,47940,3.67
 Humanities only (no DH affinity),1996–2000,1307783,cited_dh_level,Marginally,3402,0.26
 Humanities only (no DH affinity),1996–2000,1307783,cited_dh_level,Exclusively,43,0.0
 Humanities only (no DH affinity),1996–2000,1307783,cited_dh_level,Significantly,27,0.0
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Other SCImago areas,344289.96,18.54
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Medicine,319345.64,17.2
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,"No ISSN (books, chapters, ...)",225198,12.13
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Social Sciences,190673.2,10.27
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Arts and Humanities,189534.78,10.21
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,ISSN not in SCImago,180885,9.74
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Psychology,154907.03,8.34
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",120110.41,6.47
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,Neuroscience,96254.16,5.18
-Humanities only (no DH affinity),2001–2005,1856585,cited_scimago_area,"Business, Management and Accounting",35386.83,1.91
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Life & Health Sciences,622289.77,33.52
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",412539.53,22.22
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,"No ISSN (books, chapters, ...)",225198,12.13
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Arts & Humanities,199959.5,10.77
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,ISSN in neither SCImago nor DOAJ,174408,9.39
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Natural Sciences & Mathematics,134366.03,7.24
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Multidisciplinary & General,38350.33,2.07
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Engineering & Technology,30777.87,1.66
+Humanities only (no DH affinity),2001–2005,1856585,cited_field,Computer Science,18695.97,1.01
 Humanities only (no DH affinity),2001–2005,1856585,cited_dh_level,Mega-journal,58043,3.13
 Humanities only (no DH affinity),2001–2005,1856585,cited_dh_level,Marginally,4888,0.26
 Humanities only (no DH affinity),2001–2005,1856585,cited_dh_level,Significantly,57,0.0
 Humanities only (no DH affinity),2001–2005,1856585,cited_dh_level,Exclusively,51,0.0
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Other SCImago areas,692197.52,19.91
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Medicine,570604.06,16.42
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,"No ISSN (books, chapters, ...)",442735,12.74
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Social Sciences,385084.28,11.08
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Arts and Humanities,354326.65,10.19
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,ISSN not in SCImago,294897,8.48
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Psychology,268388.93,7.72
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",231304.72,6.65
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,Neuroscience,157478.35,4.53
-Humanities only (no DH affinity),2006–2010,3475996,cited_scimago_area,"Business, Management and Accounting",78979.48,2.27
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Life & Health Sciences,1137529.65,32.73
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",797805.17,22.95
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,"No ISSN (books, chapters, ...)",442735,12.74
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Arts & Humanities,375604.0,10.81
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,ISSN in neither SCImago nor DOAJ,279954,8.05
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Natural Sciences & Mathematics,262645.75,7.56
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Multidisciplinary & General,71395.67,2.05
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Engineering & Technology,69827.58,2.01
+Humanities only (no DH affinity),2006–2010,3475996,cited_field,Computer Science,38499.18,1.11
 Humanities only (no DH affinity),2006–2010,3475996,cited_dh_level,Mega-journal,106749,3.07
 Humanities only (no DH affinity),2006–2010,3475996,cited_dh_level,Marginally,11383,0.33
 Humanities only (no DH affinity),2006–2010,3475996,cited_dh_level,Significantly,235,0.01
 Humanities only (no DH affinity),2006–2010,3475996,cited_dh_level,Exclusively,135,0.0
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Other SCImago areas,1095602.83,21.75
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,"No ISSN (books, chapters, ...)",744732,14.78
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Social Sciences,691070.51,13.72
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Medicine,620280.63,12.31
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Arts and Humanities,562518.82,11.17
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Psychology,417009.45,8.28
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,ISSN not in SCImago,371830,7.38
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",199757.02,3.97
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,Neuroscience,185203.65,3.68
-Humanities only (no DH affinity),2011–2015,5037357,cited_scimago_area,"Business, Management and Accounting",149352.08,2.96
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",1370001.23,27.2
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Life & Health Sciences,1252001.03,24.85
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,"No ISSN (books, chapters, ...)",744732,14.78
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Arts & Humanities,598687.27,11.88
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Natural Sciences & Mathematics,435231.23,8.64
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,ISSN in neither SCImago nor DOAJ,343059,6.81
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Engineering & Technology,135029.32,2.68
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Multidisciplinary & General,88490.5,1.76
+Humanities only (no DH affinity),2011–2015,5037357,cited_field,Computer Science,70125.42,1.39
 Humanities only (no DH affinity),2011–2015,5037357,cited_dh_level,Mega-journal,123051,2.44
 Humanities only (no DH affinity),2011–2015,5037357,cited_dh_level,Marginally,27771,0.55
 Humanities only (no DH affinity),2011–2015,5037357,cited_dh_level,Significantly,582,0.01
 Humanities only (no DH affinity),2011–2015,5037357,cited_dh_level,Exclusively,388,0.01
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Other SCImago areas,1584651.9,20.8
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,"No ISSN (books, chapters, ...)",1318721,17.31
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Social Sciences,1185794.02,15.57
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Medicine,866783.41,11.38
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Arts and Humanities,863093.79,11.33
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Psychology,560494.92,7.36
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,ISSN not in SCImago,549314,7.21
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",236387.81,3.1
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,Neuroscience,226467.91,2.97
-Humanities only (no DH affinity),2016–2020,7618172,cited_scimago_area,"Business, Management and Accounting",226463.24,2.97
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",2154992.18,28.29
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Life & Health Sciences,1689299.38,22.17
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,"No ISSN (books, chapters, ...)",1318721,17.31
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Arts & Humanities,920877.03,12.09
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Natural Sciences & Mathematics,568952.5,7.47
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,ISSN in neither SCImago nor DOAJ,483715,6.35
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Engineering & Technology,211275.05,2.77
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Multidisciplinary & General,151934.55,1.99
+Humanities only (no DH affinity),2016–2020,7618172,cited_field,Computer Science,118405.3,1.55
 Humanities only (no DH affinity),2016–2020,7618172,cited_dh_level,Mega-journal,173433,2.28
 Humanities only (no DH affinity),2016–2020,7618172,cited_dh_level,Marginally,62522,0.82
 Humanities only (no DH affinity),2016–2020,7618172,cited_dh_level,Significantly,1129,0.01
 Humanities only (no DH affinity),2016–2020,7618172,cited_dh_level,Exclusively,1124,0.01
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Other SCImago areas,2408747.12,21.35
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,"No ISSN (books, chapters, ...)",2325930,20.62
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Social Sciences,1893205.43,16.78
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Arts and Humanities,1155524.3,10.24
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Medicine,1058486.8,9.38
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,ISSN not in SCImago,815339,7.23
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Psychology,757245.83,6.71
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,"Business, Management and Accounting",426012.74,3.78
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,Neuroscience,229663.99,2.04
-Humanities only (no DH affinity),2021–2025,11279714,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",209558.8,1.86
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",3393878.75,30.09
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,"No ISSN (books, chapters, ...)",2325930,20.62
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Life & Health Sciences,1956894.63,17.35
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Arts & Humanities,1254547.97,11.12
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Natural Sciences & Mathematics,833253.43,7.39
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,ISSN in neither SCImago nor DOAJ,668565,5.93
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Engineering & Technology,381533.02,3.38
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Computer Science,248047.45,2.2
+Humanities only (no DH affinity),2021–2025,11279714,cited_field,Multidisciplinary & General,217063.75,1.92
 Humanities only (no DH affinity),2021–2025,11279714,cited_dh_level,Mega-journal,195493,1.73
 Humanities only (no DH affinity),2021–2025,11279714,cited_dh_level,Marginally,91013,0.81
 Humanities only (no DH affinity),2021–2025,11279714,cited_dh_level,Significantly,4334,0.04
 Humanities only (no DH affinity),2021–2025,11279714,cited_dh_level,Exclusively,3234,0.03
-Exclusively,1991–1995,570,cited_scimago_area,"No ISSN (books, chapters, ...)",133,23.33
-Exclusively,1991–1995,570,cited_scimago_area,Other SCImago areas,124.7,21.88
-Exclusively,1991–1995,570,cited_scimago_area,Social Sciences,119.98,21.05
-Exclusively,1991–1995,570,cited_scimago_area,ISSN not in SCImago,104,18.25
-Exclusively,1991–1995,570,cited_scimago_area,Arts and Humanities,60.65,10.64
-Exclusively,1991–1995,570,cited_scimago_area,Psychology,15.08,2.65
-Exclusively,1991–1995,570,cited_scimago_area,Neuroscience,4.92,0.86
-Exclusively,1991–1995,570,cited_scimago_area,Medicine,4.0,0.7
-Exclusively,1991–1995,570,cited_scimago_area,"Business, Management and Accounting",2.08,0.37
-Exclusively,1991–1995,570,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",1.58,0.28
+Exclusively,1991–1995,570,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",141.58,24.84
+Exclusively,1991–1995,570,cited_field,"No ISSN (books, chapters, ...)",133,23.33
+Exclusively,1991–1995,570,cited_field,ISSN in neither SCImago nor DOAJ,103,18.07
+Exclusively,1991–1995,570,cited_field,Computer Science,85.58,15.01
+Exclusively,1991–1995,570,cited_field,Arts & Humanities,61.33,10.76
+Exclusively,1991–1995,570,cited_field,Natural Sciences & Mathematics,16.92,2.97
+Exclusively,1991–1995,570,cited_field,Life & Health Sciences,13.83,2.43
+Exclusively,1991–1995,570,cited_field,Engineering & Technology,8.25,1.45
+Exclusively,1991–1995,570,cited_field,Multidisciplinary & General,6.5,1.14
 Exclusively,1991–1995,570,cited_dh_level,Exclusively,99,17.37
 Exclusively,1991–1995,570,cited_dh_level,Marginally,24,4.21
 Exclusively,1991–1995,570,cited_dh_level,Mega-journal,9,1.58
-Exclusively,1996–2000,682,cited_scimago_area,"No ISSN (books, chapters, ...)",234,34.31
-Exclusively,1996–2000,682,cited_scimago_area,Social Sciences,131.42,19.27
-Exclusively,1996–2000,682,cited_scimago_area,Other SCImago areas,110.5,16.2
-Exclusively,1996–2000,682,cited_scimago_area,ISSN not in SCImago,101,14.81
-Exclusively,1996–2000,682,cited_scimago_area,Arts and Humanities,67.92,9.96
-Exclusively,1996–2000,682,cited_scimago_area,Psychology,21.83,3.2
-Exclusively,1996–2000,682,cited_scimago_area,Medicine,6.42,0.94
-Exclusively,1996–2000,682,cited_scimago_area,Neuroscience,5.08,0.75
-Exclusively,1996–2000,682,cited_scimago_area,"Business, Management and Accounting",3.33,0.49
-Exclusively,1996–2000,682,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",0.5,0.07
+Exclusively,1996–2000,682,cited_field,"No ISSN (books, chapters, ...)",234,34.31
+Exclusively,1996–2000,682,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",161.83,23.73
+Exclusively,1996–2000,682,cited_field,ISSN in neither SCImago nor DOAJ,99,14.52
+Exclusively,1996–2000,682,cited_field,Computer Science,76.17,11.17
+Exclusively,1996–2000,682,cited_field,Arts & Humanities,68.67,10.07
+Exclusively,1996–2000,682,cited_field,Natural Sciences & Mathematics,17.17,2.52
+Exclusively,1996–2000,682,cited_field,Life & Health Sciences,16.33,2.39
+Exclusively,1996–2000,682,cited_field,Engineering & Technology,5.0,0.73
+Exclusively,1996–2000,682,cited_field,Multidisciplinary & General,3.83,0.56
 Exclusively,1996–2000,682,cited_dh_level,Exclusively,70,10.26
 Exclusively,1996–2000,682,cited_dh_level,Marginally,19,2.79
 Exclusively,1996–2000,682,cited_dh_level,Significantly,9,1.32
 Exclusively,1996–2000,682,cited_dh_level,Mega-journal,3,0.44
-Exclusively,2001–2005,1022,cited_scimago_area,"No ISSN (books, chapters, ...)",438,42.86
-Exclusively,2001–2005,1022,cited_scimago_area,Other SCImago areas,184.58,18.06
-Exclusively,2001–2005,1022,cited_scimago_area,ISSN not in SCImago,165,16.14
-Exclusively,2001–2005,1022,cited_scimago_area,Social Sciences,121.12,11.85
-Exclusively,2001–2005,1022,cited_scimago_area,Arts and Humanities,49.33,4.83
-Exclusively,2001–2005,1022,cited_scimago_area,Psychology,22.28,2.18
-Exclusively,2001–2005,1022,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",18.1,1.77
-Exclusively,2001–2005,1022,cited_scimago_area,Medicine,13.97,1.37
-Exclusively,2001–2005,1022,cited_scimago_area,Neuroscience,6.28,0.61
-Exclusively,2001–2005,1022,cited_scimago_area,"Business, Management and Accounting",3.33,0.33
+Exclusively,2001–2005,1022,cited_field,"No ISSN (books, chapters, ...)",438,42.86
+Exclusively,2001–2005,1022,cited_field,ISSN in neither SCImago nor DOAJ,164,16.05
+Exclusively,2001–2005,1022,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",159.42,15.6
+Exclusively,2001–2005,1022,cited_field,Computer Science,119.58,11.7
+Exclusively,2001–2005,1022,cited_field,Arts & Humanities,49.5,4.84
+Exclusively,2001–2005,1022,cited_field,Life & Health Sciences,46.33,4.53
+Exclusively,2001–2005,1022,cited_field,Natural Sciences & Mathematics,30.92,3.03
+Exclusively,2001–2005,1022,cited_field,Engineering & Technology,10.58,1.04
+Exclusively,2001–2005,1022,cited_field,Multidisciplinary & General,3.67,0.36
 Exclusively,2001–2005,1022,cited_dh_level,Exclusively,142,13.89
 Exclusively,2001–2005,1022,cited_dh_level,Marginally,38,3.72
 Exclusively,2001–2005,1022,cited_dh_level,Significantly,12,1.17
 Exclusively,2001–2005,1022,cited_dh_level,Mega-journal,5,0.49
-Exclusively,2006–2010,2709,cited_scimago_area,"No ISSN (books, chapters, ...)",1036,38.24
-Exclusively,2006–2010,2709,cited_scimago_area,Other SCImago areas,681.5,25.16
-Exclusively,2006–2010,2709,cited_scimago_area,ISSN not in SCImago,379,13.99
-Exclusively,2006–2010,2709,cited_scimago_area,Social Sciences,362.22,13.37
-Exclusively,2006–2010,2709,cited_scimago_area,Arts and Humanities,92.67,3.42
-Exclusively,2006–2010,2709,cited_scimago_area,Psychology,72.53,2.68
-Exclusively,2006–2010,2709,cited_scimago_area,Medicine,34.55,1.28
-Exclusively,2006–2010,2709,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",22.26,0.82
-Exclusively,2006–2010,2709,cited_scimago_area,Neuroscience,15.74,0.58
-Exclusively,2006–2010,2709,cited_scimago_area,"Business, Management and Accounting",12.53,0.46
+Exclusively,2006–2010,2709,cited_field,"No ISSN (books, chapters, ...)",1036,38.24
+Exclusively,2006–2010,2709,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",459.37,16.96
+Exclusively,2006–2010,2709,cited_field,Computer Science,422.62,15.6
+Exclusively,2006–2010,2709,cited_field,ISSN in neither SCImago nor DOAJ,368,13.58
+Exclusively,2006–2010,2709,cited_field,Natural Sciences & Mathematics,154.03,5.69
+Exclusively,2006–2010,2709,cited_field,Life & Health Sciences,102.58,3.79
+Exclusively,2006–2010,2709,cited_field,Arts & Humanities,98.78,3.65
+Exclusively,2006–2010,2709,cited_field,Engineering & Technology,57.12,2.11
+Exclusively,2006–2010,2709,cited_field,Multidisciplinary & General,10.5,0.39
 Exclusively,2006–2010,2709,cited_dh_level,Exclusively,248,9.15
 Exclusively,2006–2010,2709,cited_dh_level,Marginally,100,3.69
 Exclusively,2006–2010,2709,cited_dh_level,Significantly,75,2.77
 Exclusively,2006–2010,2709,cited_dh_level,Mega-journal,10,0.37
-Exclusively,2011–2015,7761,cited_scimago_area,"No ISSN (books, chapters, ...)",2666,34.35
-Exclusively,2011–2015,7761,cited_scimago_area,Other SCImago areas,2105.37,27.13
-Exclusively,2011–2015,7761,cited_scimago_area,ISSN not in SCImago,1107,14.26
-Exclusively,2011–2015,7761,cited_scimago_area,Social Sciences,1067.73,13.76
-Exclusively,2011–2015,7761,cited_scimago_area,Arts and Humanities,358.65,4.62
-Exclusively,2011–2015,7761,cited_scimago_area,Psychology,194.23,2.5
-Exclusively,2011–2015,7761,cited_scimago_area,Medicine,107.75,1.39
-Exclusively,2011–2015,7761,cited_scimago_area,"Business, Management and Accounting",58.75,0.76
-Exclusively,2011–2015,7761,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",51.75,0.67
-Exclusively,2011–2015,7761,cited_scimago_area,Neuroscience,43.77,0.56
+Exclusively,2011–2015,7761,cited_field,"No ISSN (books, chapters, ...)",2666,34.35
+Exclusively,2011–2015,7761,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",1382.3,17.81
+Exclusively,2011–2015,7761,cited_field,Computer Science,1341.72,17.29
+Exclusively,2011–2015,7761,cited_field,ISSN in neither SCImago nor DOAJ,1033,13.31
+Exclusively,2011–2015,7761,cited_field,Natural Sciences & Mathematics,451.47,5.82
+Exclusively,2011–2015,7761,cited_field,Arts & Humanities,380.88,4.91
+Exclusively,2011–2015,7761,cited_field,Life & Health Sciences,257.67,3.32
+Exclusively,2011–2015,7761,cited_field,Engineering & Technology,182.13,2.35
+Exclusively,2011–2015,7761,cited_field,Multidisciplinary & General,65.83,0.85
 Exclusively,2011–2015,7761,cited_dh_level,Exclusively,636,8.19
 Exclusively,2011–2015,7761,cited_dh_level,Marginally,340,4.38
 Exclusively,2011–2015,7761,cited_dh_level,Significantly,177,2.28
 Exclusively,2011–2015,7761,cited_dh_level,Mega-journal,75,0.97
-Exclusively,2016–2020,16852,cited_scimago_area,"No ISSN (books, chapters, ...)",5636,33.44
-Exclusively,2016–2020,16852,cited_scimago_area,Other SCImago areas,4503.05,26.72
-Exclusively,2016–2020,16852,cited_scimago_area,Social Sciences,2412.08,14.31
-Exclusively,2016–2020,16852,cited_scimago_area,ISSN not in SCImago,1842,10.93
-Exclusively,2016–2020,16852,cited_scimago_area,Arts and Humanities,1227.73,7.29
-Exclusively,2016–2020,16852,cited_scimago_area,Psychology,463.48,2.75
-Exclusively,2016–2020,16852,cited_scimago_area,Medicine,331.32,1.97
-Exclusively,2016–2020,16852,cited_scimago_area,"Business, Management and Accounting",175.85,1.04
-Exclusively,2016–2020,16852,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",140.07,0.83
-Exclusively,2016–2020,16852,cited_scimago_area,Neuroscience,120.41,0.71
+Exclusively,2016–2020,16852,cited_field,"No ISSN (books, chapters, ...)",5636,33.44
+Exclusively,2016–2020,16852,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",3301.28,19.59
+Exclusively,2016–2020,16852,cited_field,Computer Science,2448.45,14.53
+Exclusively,2016–2020,16852,cited_field,ISSN in neither SCImago nor DOAJ,1653,9.81
+Exclusively,2016–2020,16852,cited_field,Arts & Humanities,1314.78,7.8
+Exclusively,2016–2020,16852,cited_field,Natural Sciences & Mathematics,967.95,5.74
+Exclusively,2016–2020,16852,cited_field,Life & Health Sciences,760.42,4.51
+Exclusively,2016–2020,16852,cited_field,Engineering & Technology,447.78,2.66
+Exclusively,2016–2020,16852,cited_field,Multidisciplinary & General,322.33,1.91
 Exclusively,2016–2020,16852,cited_dh_level,Exclusively,970,5.76
 Exclusively,2016–2020,16852,cited_dh_level,Marginally,740,4.39
 Exclusively,2016–2020,16852,cited_dh_level,Mega-journal,327,1.94
 Exclusively,2016–2020,16852,cited_dh_level,Significantly,251,1.49
-Exclusively,2021–2025,40079,cited_scimago_area,"No ISSN (books, chapters, ...)",13708,34.2
-Exclusively,2021–2025,40079,cited_scimago_area,Other SCImago areas,10366.69,25.87
-Exclusively,2021–2025,40079,cited_scimago_area,Social Sciences,5454.31,13.61
-Exclusively,2021–2025,40079,cited_scimago_area,ISSN not in SCImago,3353,8.37
-Exclusively,2021–2025,40079,cited_scimago_area,Arts and Humanities,2722.58,6.79
-Exclusively,2021–2025,40079,cited_scimago_area,Medicine,1619.9,4.04
-Exclusively,2021–2025,40079,cited_scimago_area,"Business, Management and Accounting",1364.68,3.4
-Exclusively,2021–2025,40079,cited_scimago_area,Psychology,901.85,2.25
-Exclusively,2021–2025,40079,cited_scimago_area,Neuroscience,335.02,0.84
-Exclusively,2021–2025,40079,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",252.98,0.63
+Exclusively,2021–2025,40079,cited_field,"No ISSN (books, chapters, ...)",13708,34.2
+Exclusively,2021–2025,40079,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",8328.65,20.78
+Exclusively,2021–2025,40079,cited_field,Computer Science,5518.65,13.77
+Exclusively,2021–2025,40079,cited_field,Arts & Humanities,3002.45,7.49
+Exclusively,2021–2025,40079,cited_field,ISSN in neither SCImago nor DOAJ,2743,6.84
+Exclusively,2021–2025,40079,cited_field,Life & Health Sciences,2710.37,6.76
+Exclusively,2021–2025,40079,cited_field,Natural Sciences & Mathematics,2043.95,5.1
+Exclusively,2021–2025,40079,cited_field,Engineering & Technology,1388.73,3.46
+Exclusively,2021–2025,40079,cited_field,Multidisciplinary & General,635.2,1.58
 Exclusively,2021–2025,40079,cited_dh_level,Exclusively,1939,4.84
 Exclusively,2021–2025,40079,cited_dh_level,Marginally,1438,3.59
 Exclusively,2021–2025,40079,cited_dh_level,Mega-journal,529,1.32
 Exclusively,2021–2025,40079,cited_dh_level,Significantly,417,1.04
-Significantly,1991–1995,989,cited_scimago_area,"No ISSN (books, chapters, ...)",270,27.3
-Significantly,1991–1995,989,cited_scimago_area,Other SCImago areas,228.42,23.1
-Significantly,1991–1995,989,cited_scimago_area,ISSN not in SCImago,155,15.67
-Significantly,1991–1995,989,cited_scimago_area,Social Sciences,134.07,13.56
-Significantly,1991–1995,989,cited_scimago_area,Arts and Humanities,80.65,8.15
-Significantly,1991–1995,989,cited_scimago_area,Psychology,49.83,5.04
-Significantly,1991–1995,989,cited_scimago_area,"Business, Management and Accounting",39.9,4.03
-Significantly,1991–1995,989,cited_scimago_area,Medicine,19.57,1.98
-Significantly,1991–1995,989,cited_scimago_area,Neuroscience,7.04,0.71
-Significantly,1991–1995,989,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",4.53,0.46
+Significantly,1991–1995,989,cited_field,"No ISSN (books, chapters, ...)",270,27.3
+Significantly,1991–1995,989,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",241.08,24.38
+Significantly,1991–1995,989,cited_field,ISSN in neither SCImago nor DOAJ,154,15.57
+Significantly,1991–1995,989,cited_field,Computer Science,141.67,14.32
+Significantly,1991–1995,989,cited_field,Arts & Humanities,83.83,8.48
+Significantly,1991–1995,989,cited_field,Life & Health Sciences,38.75,3.92
+Significantly,1991–1995,989,cited_field,Natural Sciences & Mathematics,31.58,3.19
+Significantly,1991–1995,989,cited_field,Engineering & Technology,18.08,1.83
+Significantly,1991–1995,989,cited_field,Multidisciplinary & General,10.0,1.01
 Significantly,1991–1995,989,cited_dh_level,Significantly,36,3.64
 Significantly,1991–1995,989,cited_dh_level,Mega-journal,9,0.91
 Significantly,1991–1995,989,cited_dh_level,Marginally,9,0.91
 Significantly,1991–1995,989,cited_dh_level,Exclusively,5,0.51
-Significantly,1996–2000,1115,cited_scimago_area,"No ISSN (books, chapters, ...)",272,24.39
-Significantly,1996–2000,1115,cited_scimago_area,Other SCImago areas,268.0,24.04
-Significantly,1996–2000,1115,cited_scimago_area,Social Sciences,213.95,19.19
-Significantly,1996–2000,1115,cited_scimago_area,ISSN not in SCImago,163,14.62
-Significantly,1996–2000,1115,cited_scimago_area,Medicine,53.62,4.81
-Significantly,1996–2000,1115,cited_scimago_area,Arts and Humanities,46.25,4.15
-Significantly,1996–2000,1115,cited_scimago_area,Psychology,45.45,4.08
-Significantly,1996–2000,1115,cited_scimago_area,"Business, Management and Accounting",34.83,3.12
-Significantly,1996–2000,1115,cited_scimago_area,Neuroscience,9.37,0.84
-Significantly,1996–2000,1115,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",8.53,0.77
+Significantly,1996–2000,1115,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",303.42,27.21
+Significantly,1996–2000,1115,cited_field,"No ISSN (books, chapters, ...)",272,24.39
+Significantly,1996–2000,1115,cited_field,ISSN in neither SCImago nor DOAJ,160,14.35
+Significantly,1996–2000,1115,cited_field,Life & Health Sciences,130.5,11.7
+Significantly,1996–2000,1115,cited_field,Computer Science,115.58,10.37
+Significantly,1996–2000,1115,cited_field,Natural Sciences & Mathematics,60.83,5.46
+Significantly,1996–2000,1115,cited_field,Arts & Humanities,47.42,4.25
+Significantly,1996–2000,1115,cited_field,Multidisciplinary & General,14.0,1.26
+Significantly,1996–2000,1115,cited_field,Engineering & Technology,11.25,1.01
 Significantly,1996–2000,1115,cited_dh_level,Significantly,56,5.02
 Significantly,1996–2000,1115,cited_dh_level,Marginally,17,1.52
 Significantly,1996–2000,1115,cited_dh_level,Exclusively,15,1.35
 Significantly,1996–2000,1115,cited_dh_level,Mega-journal,13,1.17
-Significantly,2001–2005,8852,cited_scimago_area,Other SCImago areas,4499.2,50.83
-Significantly,2001–2005,8852,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",1253.3,14.16
-Significantly,2001–2005,8852,cited_scimago_area,ISSN not in SCImago,1006,11.36
-Significantly,2001–2005,8852,cited_scimago_area,"No ISSN (books, chapters, ...)",861,9.73
-Significantly,2001–2005,8852,cited_scimago_area,Medicine,565.55,6.39
-Significantly,2001–2005,8852,cited_scimago_area,Social Sciences,326.68,3.69
-Significantly,2001–2005,8852,cited_scimago_area,Arts and Humanities,136.95,1.55
-Significantly,2001–2005,8852,cited_scimago_area,"Business, Management and Accounting",86.67,0.98
-Significantly,2001–2005,8852,cited_scimago_area,Psychology,76.08,0.86
-Significantly,2001–2005,8852,cited_scimago_area,Neuroscience,40.57,0.46
+Significantly,2001–2005,8852,cited_field,Natural Sciences & Mathematics,2972.0,33.57
+Significantly,2001–2005,8852,cited_field,Life & Health Sciences,2147.5,24.26
+Significantly,2001–2005,8852,cited_field,ISSN in neither SCImago nor DOAJ,970,10.96
+Significantly,2001–2005,8852,cited_field,"No ISSN (books, chapters, ...)",861,9.73
+Significantly,2001–2005,8852,cited_field,Computer Science,556.33,6.28
+Significantly,2001–2005,8852,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",521.75,5.89
+Significantly,2001–2005,8852,cited_field,Engineering & Technology,475.75,5.37
+Significantly,2001–2005,8852,cited_field,Multidisciplinary & General,182.67,2.06
+Significantly,2001–2005,8852,cited_field,Arts & Humanities,165.0,1.86
 Significantly,2001–2005,8852,cited_dh_level,Mega-journal,240,2.71
 Significantly,2001–2005,8852,cited_dh_level,Significantly,160,1.81
 Significantly,2001–2005,8852,cited_dh_level,Marginally,92,1.04
 Significantly,2001–2005,8852,cited_dh_level,Exclusively,11,0.12
-Significantly,2006–2010,7697,cited_scimago_area,Other SCImago areas,2366.32,30.74
-Significantly,2006–2010,7697,cited_scimago_area,"No ISSN (books, chapters, ...)",1877,24.39
-Significantly,2006–2010,7697,cited_scimago_area,Social Sciences,1258.37,16.35
-Significantly,2006–2010,7697,cited_scimago_area,ISSN not in SCImago,876,11.38
-Significantly,2006–2010,7697,cited_scimago_area,Arts and Humanities,353.72,4.6
-Significantly,2006–2010,7697,cited_scimago_area,Psychology,342.27,4.45
-Significantly,2006–2010,7697,cited_scimago_area,Medicine,242.6,3.15
-Significantly,2006–2010,7697,cited_scimago_area,"Business, Management and Accounting",221.22,2.87
-Significantly,2006–2010,7697,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",81.6,1.06
-Significantly,2006–2010,7697,cited_scimago_area,Neuroscience,77.92,1.01
+Significantly,2006–2010,7697,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",1921.83,24.97
+Significantly,2006–2010,7697,cited_field,"No ISSN (books, chapters, ...)",1877,24.39
+Significantly,2006–2010,7697,cited_field,Computer Science,1261.33,16.39
+Significantly,2006–2010,7697,cited_field,ISSN in neither SCImago nor DOAJ,843,10.95
+Significantly,2006–2010,7697,cited_field,Life & Health Sciences,627.75,8.16
+Significantly,2006–2010,7697,cited_field,Natural Sciences & Mathematics,520.17,6.76
+Significantly,2006–2010,7697,cited_field,Arts & Humanities,367.67,4.78
+Significantly,2006–2010,7697,cited_field,Engineering & Technology,199.75,2.6
+Significantly,2006–2010,7697,cited_field,Multidisciplinary & General,78.5,1.02
 Significantly,2006–2010,7697,cited_dh_level,Significantly,501,6.51
 Significantly,2006–2010,7697,cited_dh_level,Marginally,308,4.0
 Significantly,2006–2010,7697,cited_dh_level,Mega-journal,106,1.38
 Significantly,2006–2010,7697,cited_dh_level,Exclusively,66,0.86
-Significantly,2011–2015,36368,cited_scimago_area,Other SCImago areas,20564.94,56.55
-Significantly,2011–2015,36368,cited_scimago_area,"No ISSN (books, chapters, ...)",4549,12.51
-Significantly,2011–2015,36368,cited_scimago_area,ISSN not in SCImago,3150,8.66
-Significantly,2011–2015,36368,cited_scimago_area,Medicine,2520.4,6.93
-Significantly,2011–2015,36368,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",2003.44,5.51
-Significantly,2011–2015,36368,cited_scimago_area,Social Sciences,1919.37,5.28
-Significantly,2011–2015,36368,cited_scimago_area,Arts and Humanities,703.48,1.93
-Significantly,2011–2015,36368,cited_scimago_area,Psychology,435.18,1.2
-Significantly,2011–2015,36368,cited_scimago_area,"Business, Management and Accounting",300.2,0.83
-Significantly,2011–2015,36368,cited_scimago_area,Neuroscience,221.99,0.61
+Significantly,2011–2015,36368,cited_field,Natural Sciences & Mathematics,11083.08,30.47
+Significantly,2011–2015,36368,cited_field,Life & Health Sciences,6490.0,17.85
+Significantly,2011–2015,36368,cited_field,Engineering & Technology,5500.42,15.12
+Significantly,2011–2015,36368,cited_field,"No ISSN (books, chapters, ...)",4549,12.51
+Significantly,2011–2015,36368,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",2940.83,8.09
+Significantly,2011–2015,36368,cited_field,ISSN in neither SCImago nor DOAJ,2938,8.08
+Significantly,2011–2015,36368,cited_field,Computer Science,1795.08,4.94
+Significantly,2011–2015,36368,cited_field,Arts & Humanities,768.17,2.11
+Significantly,2011–2015,36368,cited_field,Multidisciplinary & General,303.42,0.83
 Significantly,2011–2015,36368,cited_dh_level,Significantly,836,2.3
 Significantly,2011–2015,36368,cited_dh_level,Marginally,685,1.88
 Significantly,2011–2015,36368,cited_dh_level,Mega-journal,382,1.05
 Significantly,2011–2015,36368,cited_dh_level,Exclusively,143,0.39
-Significantly,2016–2020,22052,cited_scimago_area,"No ISSN (books, chapters, ...)",7641,34.65
-Significantly,2016–2020,22052,cited_scimago_area,Other SCImago areas,5358.77,24.3
-Significantly,2016–2020,22052,cited_scimago_area,Social Sciences,3733.75,16.93
-Significantly,2016–2020,22052,cited_scimago_area,ISSN not in SCImago,2094,9.5
-Significantly,2016–2020,22052,cited_scimago_area,Arts and Humanities,1328.95,6.03
-Significantly,2016–2020,22052,cited_scimago_area,Psychology,577.28,2.62
-Significantly,2016–2020,22052,cited_scimago_area,Medicine,533.45,2.42
-Significantly,2016–2020,22052,cited_scimago_area,"Business, Management and Accounting",352.4,1.6
-Significantly,2016–2020,22052,cited_scimago_area,Neuroscience,232.18,1.05
-Significantly,2016–2020,22052,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",200.23,0.91
+Significantly,2016–2020,22052,cited_field,"No ISSN (books, chapters, ...)",7641,34.65
+Significantly,2016–2020,22052,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",5009.13,22.72
+Significantly,2016–2020,22052,cited_field,Computer Science,2904.72,13.17
+Significantly,2016–2020,22052,cited_field,ISSN in neither SCImago nor DOAJ,1915,8.68
+Significantly,2016–2020,22052,cited_field,Arts & Humanities,1398.47,6.34
+Significantly,2016–2020,22052,cited_field,Life & Health Sciences,1214.08,5.51
+Significantly,2016–2020,22052,cited_field,Natural Sciences & Mathematics,1008.22,4.57
+Significantly,2016–2020,22052,cited_field,Engineering & Technology,524.47,2.38
+Significantly,2016–2020,22052,cited_field,Multidisciplinary & General,436.92,1.98
 Significantly,2016–2020,22052,cited_dh_level,Significantly,1210,5.49
 Significantly,2016–2020,22052,cited_dh_level,Marginally,1171,5.31
 Significantly,2016–2020,22052,cited_dh_level,Mega-journal,470,2.13
 Significantly,2016–2020,22052,cited_dh_level,Exclusively,192,0.87
-Significantly,2021–2025,87733,cited_scimago_area,"No ISSN (books, chapters, ...)",27350,31.17
-Significantly,2021–2025,87733,cited_scimago_area,Other SCImago areas,24624.56,28.07
-Significantly,2021–2025,87733,cited_scimago_area,Social Sciences,13299.2,15.16
-Significantly,2021–2025,87733,cited_scimago_area,ISSN not in SCImago,6297,7.18
-Significantly,2021–2025,87733,cited_scimago_area,Arts and Humanities,5590.73,6.37
-Significantly,2021–2025,87733,cited_scimago_area,Medicine,3646.28,4.16
-Significantly,2021–2025,87733,cited_scimago_area,Psychology,2522.5,2.88
-Significantly,2021–2025,87733,cited_scimago_area,"Business, Management and Accounting",2486.62,2.83
-Significantly,2021–2025,87733,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",1083.02,1.23
-Significantly,2021–2025,87733,cited_scimago_area,Neuroscience,833.09,0.95
+Significantly,2021–2025,87733,cited_field,"No ISSN (books, chapters, ...)",27350,31.17
+Significantly,2021–2025,87733,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",19935.33,22.72
+Significantly,2021–2025,87733,cited_field,Computer Science,9616.0,10.96
+Significantly,2021–2025,87733,cited_field,Life & Health Sciences,7395.12,8.43
+Significantly,2021–2025,87733,cited_field,Natural Sciences & Mathematics,6883.72,7.85
+Significantly,2021–2025,87733,cited_field,Arts & Humanities,5975.88,6.81
+Significantly,2021–2025,87733,cited_field,ISSN in neither SCImago nor DOAJ,5447,6.21
+Significantly,2021–2025,87733,cited_field,Engineering & Technology,3428.67,3.91
+Significantly,2021–2025,87733,cited_field,Multidisciplinary & General,1701.28,1.94
 Significantly,2021–2025,87733,cited_dh_level,Marginally,3067,3.5
 Significantly,2021–2025,87733,cited_dh_level,Significantly,2985,3.4
 Significantly,2021–2025,87733,cited_dh_level,Mega-journal,1427,1.63
 Significantly,2021–2025,87733,cited_dh_level,Exclusively,303,0.35
-Marginally,1991–1995,21226,cited_scimago_area,Other SCImago areas,5425.32,25.56
-Marginally,1991–1995,21226,cited_scimago_area,Social Sciences,4061.91,19.14
-Marginally,1991–1995,21226,cited_scimago_area,ISSN not in SCImago,3464,16.32
-Marginally,1991–1995,21226,cited_scimago_area,"No ISSN (books, chapters, ...)",2698,12.71
-Marginally,1991–1995,21226,cited_scimago_area,Arts and Humanities,2333.03,10.99
-Marginally,1991–1995,21226,cited_scimago_area,Medicine,1278.53,6.02
-Marginally,1991–1995,21226,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",747.89,3.52
-Marginally,1991–1995,21226,cited_scimago_area,"Business, Management and Accounting",533.06,2.51
-Marginally,1991–1995,21226,cited_scimago_area,Psychology,441.11,2.08
-Marginally,1991–1995,21226,cited_scimago_area,Neuroscience,243.14,1.15
+Marginally,1991–1995,21226,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",5509.92,25.96
+Marginally,1991–1995,21226,cited_field,Life & Health Sciences,3495.25,16.47
+Marginally,1991–1995,21226,cited_field,ISSN in neither SCImago nor DOAJ,3425,16.14
+Marginally,1991–1995,21226,cited_field,"No ISSN (books, chapters, ...)",2698,12.71
+Marginally,1991–1995,21226,cited_field,Arts & Humanities,2373.75,11.18
+Marginally,1991–1995,21226,cited_field,Computer Science,1746.33,8.23
+Marginally,1991–1995,21226,cited_field,Natural Sciences & Mathematics,1007.67,4.75
+Marginally,1991–1995,21226,cited_field,Multidisciplinary & General,500.33,2.36
+Marginally,1991–1995,21226,cited_field,Engineering & Technology,469.75,2.21
 Marginally,1991–1995,21226,cited_dh_level,Marginally,2093,9.86
 Marginally,1991–1995,21226,cited_dh_level,Mega-journal,774,3.65
 Marginally,1991–1995,21226,cited_dh_level,Exclusively,30,0.14
 Marginally,1991–1995,21226,cited_dh_level,Significantly,2,0.01
-Marginally,1996–2000,25469,cited_scimago_area,Other SCImago areas,5874.29,23.06
-Marginally,1996–2000,25469,cited_scimago_area,Social Sciences,5052.96,19.84
-Marginally,1996–2000,25469,cited_scimago_area,ISSN not in SCImago,3866,15.18
-Marginally,1996–2000,25469,cited_scimago_area,"No ISSN (books, chapters, ...)",3834,15.05
-Marginally,1996–2000,25469,cited_scimago_area,Medicine,2813.38,11.05
-Marginally,1996–2000,25469,cited_scimago_area,Arts and Humanities,1937.64,7.61
-Marginally,1996–2000,25469,cited_scimago_area,"Business, Management and Accounting",686.33,2.69
-Marginally,1996–2000,25469,cited_scimago_area,Psychology,676.67,2.66
-Marginally,1996–2000,25469,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",564.12,2.21
-Marginally,1996–2000,25469,cited_scimago_area,Neuroscience,163.62,0.64
+Marginally,1996–2000,25469,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",6740.5,26.47
+Marginally,1996–2000,25469,cited_field,Life & Health Sciences,4491.45,17.63
+Marginally,1996–2000,25469,cited_field,"No ISSN (books, chapters, ...)",3834,15.05
+Marginally,1996–2000,25469,cited_field,ISSN in neither SCImago nor DOAJ,3809,14.96
+Marginally,1996–2000,25469,cited_field,Computer Science,2461.38,9.66
+Marginally,1996–2000,25469,cited_field,Arts & Humanities,2004.92,7.87
+Marginally,1996–2000,25469,cited_field,Natural Sciences & Mathematics,1116.75,4.38
+Marginally,1996–2000,25469,cited_field,Engineering & Technology,755.75,2.97
+Marginally,1996–2000,25469,cited_field,Multidisciplinary & General,255.25,1.0
 Marginally,1996–2000,25469,cited_dh_level,Marginally,2552,10.02
 Marginally,1996–2000,25469,cited_dh_level,Mega-journal,334,1.31
 Marginally,1996–2000,25469,cited_dh_level,Significantly,28,0.11
 Marginally,1996–2000,25469,cited_dh_level,Exclusively,23,0.09
-Marginally,2001–2005,76161,cited_scimago_area,Other SCImago areas,16712.33,21.94
-Marginally,2001–2005,76161,cited_scimago_area,Social Sciences,11562.68,15.18
-Marginally,2001–2005,76161,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",11406.07,14.98
-Marginally,2001–2005,76161,cited_scimago_area,"No ISSN (books, chapters, ...)",10240,13.45
-Marginally,2001–2005,76161,cited_scimago_area,ISSN not in SCImago,9714,12.75
-Marginally,2001–2005,76161,cited_scimago_area,Medicine,7740.94,10.16
-Marginally,2001–2005,76161,cited_scimago_area,Arts and Humanities,4353.33,5.72
-Marginally,2001–2005,76161,cited_scimago_area,Neuroscience,1802.16,2.37
-Marginally,2001–2005,76161,cited_scimago_area,"Business, Management and Accounting",1436.92,1.89
-Marginally,2001–2005,76161,cited_scimago_area,Psychology,1192.58,1.57
+Marginally,2001–2005,76161,cited_field,Life & Health Sciences,24191.83,31.76
+Marginally,2001–2005,76161,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",15074.52,19.79
+Marginally,2001–2005,76161,cited_field,"No ISSN (books, chapters, ...)",10240,13.45
+Marginally,2001–2005,76161,cited_field,ISSN in neither SCImago nor DOAJ,9460,12.42
+Marginally,2001–2005,76161,cited_field,Computer Science,5333.1,7.0
+Marginally,2001–2005,76161,cited_field,Arts & Humanities,4486.77,5.89
+Marginally,2001–2005,76161,cited_field,Natural Sciences & Mathematics,3331.18,4.37
+Marginally,2001–2005,76161,cited_field,Multidisciplinary & General,2429.08,3.19
+Marginally,2001–2005,76161,cited_field,Engineering & Technology,1614.52,2.12
 Marginally,2001–2005,76161,cited_dh_level,Marginally,6376,8.37
 Marginally,2001–2005,76161,cited_dh_level,Mega-journal,3489,4.58
 Marginally,2001–2005,76161,cited_dh_level,Significantly,269,0.35
 Marginally,2001–2005,76161,cited_dh_level,Exclusively,65,0.09
-Marginally,2006–2010,134142,cited_scimago_area,Other SCImago areas,36346.97,27.1
-Marginally,2006–2010,134142,cited_scimago_area,Social Sciences,28573.83,21.3
-Marginally,2006–2010,134142,cited_scimago_area,"No ISSN (books, chapters, ...)",23635,17.62
-Marginally,2006–2010,134142,cited_scimago_area,ISSN not in SCImago,16589,12.37
-Marginally,2006–2010,134142,cited_scimago_area,Arts and Humanities,13103.03,9.77
-Marginally,2006–2010,134142,cited_scimago_area,Medicine,5098.16,3.8
-Marginally,2006–2010,134142,cited_scimago_area,"Business, Management and Accounting",3476.98,2.59
-Marginally,2006–2010,134142,cited_scimago_area,Psychology,3168.68,2.36
-Marginally,2006–2010,134142,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",2539.0,1.89
-Marginally,2006–2010,134142,cited_scimago_area,Neuroscience,1611.34,1.2
+Marginally,2006–2010,134142,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",37267.67,27.78
+Marginally,2006–2010,134142,cited_field,"No ISSN (books, chapters, ...)",23635,17.62
+Marginally,2006–2010,134142,cited_field,ISSN in neither SCImago nor DOAJ,16007,11.93
+Marginally,2006–2010,134142,cited_field,Life & Health Sciences,14299.73,10.66
+Marginally,2006–2010,134142,cited_field,Arts & Humanities,13469.52,10.04
+Marginally,2006–2010,134142,cited_field,Natural Sciences & Mathematics,11797.08,8.79
+Marginally,2006–2010,134142,cited_field,Computer Science,11133.58,8.3
+Marginally,2006–2010,134142,cited_field,Engineering & Technology,4329.33,3.23
+Marginally,2006–2010,134142,cited_field,Multidisciplinary & General,2203.08,1.64
 Marginally,2006–2010,134142,cited_dh_level,Marginally,15166,11.31
 Marginally,2006–2010,134142,cited_dh_level,Mega-journal,3226,2.4
 Marginally,2006–2010,134142,cited_dh_level,Significantly,559,0.42
 Marginally,2006–2010,134142,cited_dh_level,Exclusively,193,0.14
-Marginally,2011–2015,290343,cited_scimago_area,Other SCImago areas,102913.88,35.45
-Marginally,2011–2015,290343,cited_scimago_area,Social Sciences,48026.22,16.54
-Marginally,2011–2015,290343,cited_scimago_area,"No ISSN (books, chapters, ...)",40437,13.93
-Marginally,2011–2015,290343,cited_scimago_area,ISSN not in SCImago,29050,10.01
-Marginally,2011–2015,290343,cited_scimago_area,Arts and Humanities,22885.26,7.88
-Marginally,2011–2015,290343,cited_scimago_area,Medicine,20560.89,7.08
-Marginally,2011–2015,290343,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",10077.88,3.47
-Marginally,2011–2015,290343,cited_scimago_area,"Business, Management and Accounting",7210.35,2.48
-Marginally,2011–2015,290343,cited_scimago_area,Psychology,6165.39,2.12
-Marginally,2011–2015,290343,cited_scimago_area,Neuroscience,3016.13,1.04
+Marginally,2011–2015,290343,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",67330.17,23.19
+Marginally,2011–2015,290343,cited_field,Life & Health Sciences,45594.58,15.7
+Marginally,2011–2015,290343,cited_field,"No ISSN (books, chapters, ...)",40437,13.93
+Marginally,2011–2015,290343,cited_field,Natural Sciences & Mathematics,34622.33,11.92
+Marginally,2011–2015,290343,cited_field,Computer Science,27742.5,9.56
+Marginally,2011–2015,290343,cited_field,ISSN in neither SCImago nor DOAJ,27156,9.35
+Marginally,2011–2015,290343,cited_field,Arts & Humanities,23880.75,8.23
+Marginally,2011–2015,290343,cited_field,Engineering & Technology,17972.33,6.19
+Marginally,2011–2015,290343,cited_field,Multidisciplinary & General,5607.33,1.93
 Marginally,2011–2015,290343,cited_dh_level,Marginally,29039,10.0
 Marginally,2011–2015,290343,cited_dh_level,Mega-journal,7496,2.58
 Marginally,2011–2015,290343,cited_dh_level,Significantly,838,0.29
 Marginally,2011–2015,290343,cited_dh_level,Exclusively,390,0.13
-Marginally,2016–2020,360641,cited_scimago_area,Other SCImago areas,138224.92,38.33
-Marginally,2016–2020,360641,cited_scimago_area,Social Sciences,65938.51,18.28
-Marginally,2016–2020,360641,cited_scimago_area,"No ISSN (books, chapters, ...)",56355,15.63
-Marginally,2016–2020,360641,cited_scimago_area,ISSN not in SCImago,28611,7.93
-Marginally,2016–2020,360641,cited_scimago_area,Arts and Humanities,23103.39,6.41
-Marginally,2016–2020,360641,cited_scimago_area,Medicine,17970.67,4.98
-Marginally,2016–2020,360641,cited_scimago_area,"Business, Management and Accounting",10582.61,2.93
-Marginally,2016–2020,360641,cited_scimago_area,Psychology,9714.37,2.69
-Marginally,2016–2020,360641,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",6627.51,1.84
-Marginally,2016–2020,360641,cited_scimago_area,Neuroscience,3513.02,0.97
+Marginally,2016–2020,360641,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",95578.7,26.5
+Marginally,2016–2020,360641,cited_field,"No ISSN (books, chapters, ...)",56355,15.63
+Marginally,2016–2020,360641,cited_field,Computer Science,48925.28,13.57
+Marginally,2016–2020,360641,cited_field,Natural Sciences & Mathematics,39701.53,11.01
+Marginally,2016–2020,360641,cited_field,Life & Health Sciences,37841.42,10.49
+Marginally,2016–2020,360641,cited_field,ISSN in neither SCImago nor DOAJ,25543,7.08
+Marginally,2016–2020,360641,cited_field,Engineering & Technology,25536.37,7.08
+Marginally,2016–2020,360641,cited_field,Arts & Humanities,24548.45,6.81
+Marginally,2016–2020,360641,cited_field,Multidisciplinary & General,6611.25,1.83
 Marginally,2016–2020,360641,cited_dh_level,Marginally,34472,9.56
 Marginally,2016–2020,360641,cited_dh_level,Mega-journal,7371,2.04
 Marginally,2016–2020,360641,cited_dh_level,Significantly,743,0.21
 Marginally,2016–2020,360641,cited_dh_level,Exclusively,576,0.16
-Marginally,2021–2025,619471,cited_scimago_area,Other SCImago areas,248193.91,40.07
-Marginally,2021–2025,619471,cited_scimago_area,"No ISSN (books, chapters, ...)",127714,20.62
-Marginally,2021–2025,619471,cited_scimago_area,Social Sciences,102483.69,16.54
-Marginally,2021–2025,619471,cited_scimago_area,ISSN not in SCImago,35371,5.71
-Marginally,2021–2025,619471,cited_scimago_area,Arts and Humanities,29547.45,4.77
-Marginally,2021–2025,619471,cited_scimago_area,Medicine,23202.08,3.75
-Marginally,2021–2025,619471,cited_scimago_area,"Business, Management and Accounting",21816.46,3.52
-Marginally,2021–2025,619471,cited_scimago_area,Psychology,16273.79,2.63
-Marginally,2021–2025,619471,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",8090.53,1.31
-Marginally,2021–2025,619471,cited_scimago_area,Neuroscience,6778.08,1.09
+Marginally,2021–2025,619471,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",157390.35,25.41
+Marginally,2021–2025,619471,cited_field,"No ISSN (books, chapters, ...)",127714,20.62
+Marginally,2021–2025,619471,cited_field,Computer Science,112346.65,18.14
+Marginally,2021–2025,619471,cited_field,Natural Sciences & Mathematics,51874.57,8.37
+Marginally,2021–2025,619471,cited_field,Life & Health Sciences,50138.38,8.09
+Marginally,2021–2025,619471,cited_field,Engineering & Technology,46394.82,7.49
+Marginally,2021–2025,619471,cited_field,Arts & Humanities,31930.65,5.15
+Marginally,2021–2025,619471,cited_field,ISSN in neither SCImago nor DOAJ,29716,4.8
+Marginally,2021–2025,619471,cited_field,Multidisciplinary & General,11965.58,1.93
 Marginally,2021–2025,619471,cited_dh_level,Marginally,53516,8.64
 Marginally,2021–2025,619471,cited_dh_level,Mega-journal,10346,1.67
 Marginally,2021–2025,619471,cited_dh_level,Significantly,1266,0.2
 Marginally,2021–2025,619471,cited_dh_level,Exclusively,745,0.12
-Mega-journal,1991–1995,169561,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",58312.74,34.39
-Mega-journal,1991–1995,169561,cited_scimago_area,Other SCImago areas,58166.67,34.3
-Mega-journal,1991–1995,169561,cited_scimago_area,ISSN not in SCImago,16882,9.96
-Mega-journal,1991–1995,169561,cited_scimago_area,Medicine,13363.14,7.88
-Mega-journal,1991–1995,169561,cited_scimago_area,Arts and Humanities,8982.62,5.3
-Mega-journal,1991–1995,169561,cited_scimago_area,Neuroscience,6796.68,4.01
-Mega-journal,1991–1995,169561,cited_scimago_area,"No ISSN (books, chapters, ...)",5453,3.22
-Mega-journal,1991–1995,169561,cited_scimago_area,Social Sciences,1111.58,0.66
-Mega-journal,1991–1995,169561,cited_scimago_area,Psychology,396.18,0.23
-Mega-journal,1991–1995,169561,cited_scimago_area,"Business, Management and Accounting",96.38,0.06
+Mega-journal,1991–1995,169561,cited_field,Life & Health Sciences,89286.0,52.66
+Mega-journal,1991–1995,169561,cited_field,Multidisciplinary & General,23466.83,13.84
+Mega-journal,1991–1995,169561,cited_field,Natural Sciences & Mathematics,19984.08,11.79
+Mega-journal,1991–1995,169561,cited_field,ISSN in neither SCImago nor DOAJ,16507,9.74
+Mega-journal,1991–1995,169561,cited_field,Arts & Humanities,9066.83,5.35
+Mega-journal,1991–1995,169561,cited_field,"No ISSN (books, chapters, ...)",5453,3.22
+Mega-journal,1991–1995,169561,cited_field,Engineering & Technology,3477.92,2.05
+Mega-journal,1991–1995,169561,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",2054.42,1.21
+Mega-journal,1991–1995,169561,cited_field,Computer Science,264.92,0.16
 Mega-journal,1991–1995,169561,cited_dh_level,Mega-journal,38075,22.46
 Mega-journal,1991–1995,169561,cited_dh_level,Marginally,52,0.03
 Mega-journal,1991–1995,169561,cited_dh_level,Significantly,5,0.0
 Mega-journal,1991–1995,169561,cited_dh_level,Exclusively,1,0.0
-Mega-journal,1996–2000,168678,cited_scimago_area,Other SCImago areas,61532.82,36.48
-Mega-journal,1996–2000,168678,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",51843.29,30.74
-Mega-journal,1996–2000,168678,cited_scimago_area,ISSN not in SCImago,16261,9.64
-Mega-journal,1996–2000,168678,cited_scimago_area,Medicine,14327.2,8.49
-Mega-journal,1996–2000,168678,cited_scimago_area,Arts and Humanities,8840.27,5.24
-Mega-journal,1996–2000,168678,cited_scimago_area,Neuroscience,8740.14,5.18
-Mega-journal,1996–2000,168678,cited_scimago_area,"No ISSN (books, chapters, ...)",5378,3.19
-Mega-journal,1996–2000,168678,cited_scimago_area,Social Sciences,1106.42,0.66
-Mega-journal,1996–2000,168678,cited_scimago_area,Psychology,580.83,0.34
-Mega-journal,1996–2000,168678,cited_scimago_area,"Business, Management and Accounting",68.03,0.04
+Mega-journal,1996–2000,168678,cited_field,Life & Health Sciences,87122.83,51.65
+Mega-journal,1996–2000,168678,cited_field,Natural Sciences & Mathematics,23881.83,14.16
+Mega-journal,1996–2000,168678,cited_field,Multidisciplinary & General,21481.5,12.74
+Mega-journal,1996–2000,168678,cited_field,ISSN in neither SCImago nor DOAJ,15946,9.45
+Mega-journal,1996–2000,168678,cited_field,Arts & Humanities,8956.33,5.31
+Mega-journal,1996–2000,168678,cited_field,"No ISSN (books, chapters, ...)",5378,3.19
+Mega-journal,1996–2000,168678,cited_field,Engineering & Technology,3592.58,2.13
+Mega-journal,1996–2000,168678,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",2084.42,1.24
+Mega-journal,1996–2000,168678,cited_field,Computer Science,234.5,0.14
 Mega-journal,1996–2000,168678,cited_dh_level,Mega-journal,35684,21.16
 Mega-journal,1996–2000,168678,cited_dh_level,Marginally,28,0.02
 Mega-journal,1996–2000,168678,cited_dh_level,Significantly,6,0.0
-Mega-journal,2001–2005,151270,cited_scimago_area,Other SCImago areas,60791.13,40.19
-Mega-journal,2001–2005,151270,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",42169.06,27.88
-Mega-journal,2001–2005,151270,cited_scimago_area,ISSN not in SCImago,12537,8.29
-Mega-journal,2001–2005,151270,cited_scimago_area,Medicine,12413.63,8.21
-Mega-journal,2001–2005,151270,cited_scimago_area,Arts and Humanities,8794.75,5.81
-Mega-journal,2001–2005,151270,cited_scimago_area,Neuroscience,8422.69,5.57
-Mega-journal,2001–2005,151270,cited_scimago_area,"No ISSN (books, chapters, ...)",4298,2.84
-Mega-journal,2001–2005,151270,cited_scimago_area,Social Sciences,960.82,0.64
-Mega-journal,2001–2005,151270,cited_scimago_area,Psychology,783.17,0.52
-Mega-journal,2001–2005,151270,cited_scimago_area,"Business, Management and Accounting",99.75,0.07
+Mega-journal,2001–2005,151270,cited_field,Life & Health Sciences,75282.58,49.77
+Mega-journal,2001–2005,151270,cited_field,Natural Sciences & Mathematics,24245.5,16.03
+Mega-journal,2001–2005,151270,cited_field,Multidisciplinary & General,19850.58,13.12
+Mega-journal,2001–2005,151270,cited_field,ISSN in neither SCImago nor DOAJ,12272,8.11
+Mega-journal,2001–2005,151270,cited_field,Arts & Humanities,8893.42,5.88
+Mega-journal,2001–2005,151270,cited_field,"No ISSN (books, chapters, ...)",4298,2.84
+Mega-journal,2001–2005,151270,cited_field,Engineering & Technology,3948.75,2.61
+Mega-journal,2001–2005,151270,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",2207.75,1.46
+Mega-journal,2001–2005,151270,cited_field,Computer Science,271.42,0.18
 Mega-journal,2001–2005,151270,cited_dh_level,Mega-journal,33918,22.42
 Mega-journal,2001–2005,151270,cited_dh_level,Marginally,38,0.03
 Mega-journal,2001–2005,151270,cited_dh_level,Significantly,6,0.0
-Mega-journal,2006–2010,144930,cited_scimago_area,Other SCImago areas,65615.9,45.27
-Mega-journal,2006–2010,144930,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",34066.82,23.51
-Mega-journal,2006–2010,144930,cited_scimago_area,Medicine,11363.26,7.84
-Mega-journal,2006–2010,144930,cited_scimago_area,ISSN not in SCImago,10699,7.38
-Mega-journal,2006–2010,144930,cited_scimago_area,Arts and Humanities,8753.39,6.04
-Mega-journal,2006–2010,144930,cited_scimago_area,Neuroscience,6982.84,4.82
-Mega-journal,2006–2010,144930,cited_scimago_area,"No ISSN (books, chapters, ...)",4362,3.01
-Mega-journal,2006–2010,144930,cited_scimago_area,Social Sciences,1634.31,1.13
-Mega-journal,2006–2010,144930,cited_scimago_area,Psychology,1243.03,0.86
-Mega-journal,2006–2010,144930,cited_scimago_area,"Business, Management and Accounting",209.45,0.14
+Mega-journal,2006–2010,144930,cited_field,Life & Health Sciences,65397.2,45.12
+Mega-journal,2006–2010,144930,cited_field,Natural Sciences & Mathematics,27003.78,18.63
+Mega-journal,2006–2010,144930,cited_field,Multidisciplinary & General,19665.08,13.57
+Mega-journal,2006–2010,144930,cited_field,ISSN in neither SCImago nor DOAJ,10226,7.06
+Mega-journal,2006–2010,144930,cited_field,Arts & Humanities,8918.95,6.15
+Mega-journal,2006–2010,144930,cited_field,Engineering & Technology,4957.53,3.42
+Mega-journal,2006–2010,144930,cited_field,"No ISSN (books, chapters, ...)",4362,3.01
+Mega-journal,2006–2010,144930,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",3927.62,2.71
+Mega-journal,2006–2010,144930,cited_field,Computer Science,471.83,0.33
 Mega-journal,2006–2010,144930,cited_dh_level,Mega-journal,33240,22.94
 Mega-journal,2006–2010,144930,cited_dh_level,Marginally,79,0.05
 Mega-journal,2006–2010,144930,cited_dh_level,Significantly,10,0.01
-Mega-journal,2011–2015,207641,cited_scimago_area,Other SCImago areas,99241.05,47.79
-Mega-journal,2011–2015,207641,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",45901.15,22.11
-Mega-journal,2011–2015,207641,cited_scimago_area,Medicine,17384.2,8.37
-Mega-journal,2011–2015,207641,cited_scimago_area,ISSN not in SCImago,15272,7.36
-Mega-journal,2011–2015,207641,cited_scimago_area,Arts and Humanities,9903.22,4.77
-Mega-journal,2011–2015,207641,cited_scimago_area,Neuroscience,8268.93,3.98
-Mega-journal,2011–2015,207641,cited_scimago_area,"No ISSN (books, chapters, ...)",7295,3.51
-Mega-journal,2011–2015,207641,cited_scimago_area,Social Sciences,2732.52,1.32
-Mega-journal,2011–2015,207641,cited_scimago_area,Psychology,1353.43,0.65
-Mega-journal,2011–2015,207641,cited_scimago_area,"Business, Management and Accounting",289.5,0.14
+Mega-journal,2011–2015,207641,cited_field,Life & Health Sciences,91889.58,44.25
+Mega-journal,2011–2015,207641,cited_field,Natural Sciences & Mathematics,42860.87,20.64
+Mega-journal,2011–2015,207641,cited_field,Multidisciplinary & General,25535.42,12.3
+Mega-journal,2011–2015,207641,cited_field,ISSN in neither SCImago nor DOAJ,14358,6.91
+Mega-journal,2011–2015,207641,cited_field,Arts & Humanities,10260.45,4.94
+Mega-journal,2011–2015,207641,cited_field,Engineering & Technology,8386.12,4.04
+Mega-journal,2011–2015,207641,cited_field,"No ISSN (books, chapters, ...)",7295,3.51
+Mega-journal,2011–2015,207641,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",5776.45,2.78
+Mega-journal,2011–2015,207641,cited_field,Computer Science,1279.12,0.62
 Mega-journal,2011–2015,207641,cited_dh_level,Mega-journal,40690,19.6
 Mega-journal,2011–2015,207641,cited_dh_level,Marginally,149,0.07
 Mega-journal,2011–2015,207641,cited_dh_level,Significantly,5,0.0
 Mega-journal,2011–2015,207641,cited_dh_level,Exclusively,1,0.0
-Mega-journal,2016–2020,243330,cited_scimago_area,Other SCImago areas,119035.15,48.92
-Mega-journal,2016–2020,243330,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",53480.04,21.98
-Mega-journal,2016–2020,243330,cited_scimago_area,Medicine,21525.82,8.85
-Mega-journal,2016–2020,243330,cited_scimago_area,ISSN not in SCImago,15637,6.43
-Mega-journal,2016–2020,243330,cited_scimago_area,Arts and Humanities,10490.07,4.31
-Mega-journal,2016–2020,243330,cited_scimago_area,Neuroscience,9875.05,4.06
-Mega-journal,2016–2020,243330,cited_scimago_area,"No ISSN (books, chapters, ...)",9177,3.77
-Mega-journal,2016–2020,243330,cited_scimago_area,Social Sciences,2745.28,1.13
-Mega-journal,2016–2020,243330,cited_scimago_area,Psychology,1055.18,0.43
-Mega-journal,2016–2020,243330,cited_scimago_area,"Business, Management and Accounting",309.4,0.13
+Mega-journal,2016–2020,243330,cited_field,Life & Health Sciences,105986.83,43.56
+Mega-journal,2016–2020,243330,cited_field,Natural Sciences & Mathematics,51703.08,21.25
+Mega-journal,2016–2020,243330,cited_field,Multidisciplinary & General,29451.5,12.1
+Mega-journal,2016–2020,243330,cited_field,ISSN in neither SCImago nor DOAJ,14572,5.99
+Mega-journal,2016–2020,243330,cited_field,Engineering & Technology,13763.17,5.66
+Mega-journal,2016–2020,243330,cited_field,Arts & Humanities,10828.33,4.45
+Mega-journal,2016–2020,243330,cited_field,"No ISSN (books, chapters, ...)",9177,3.77
+Mega-journal,2016–2020,243330,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",5727.83,2.35
+Mega-journal,2016–2020,243330,cited_field,Computer Science,2120.25,0.87
 Mega-journal,2016–2020,243330,cited_dh_level,Mega-journal,43025,17.68
 Mega-journal,2016–2020,243330,cited_dh_level,Marginally,156,0.06
 Mega-journal,2016–2020,243330,cited_dh_level,Significantly,5,0.0
 Mega-journal,2016–2020,243330,cited_dh_level,Exclusively,1,0.0
-Mega-journal,2021–2025,291391,cited_scimago_area,Other SCImago areas,149372.13,51.26
-Mega-journal,2021–2025,291391,cited_scimago_area,"Biochemistry, Genetics and Molecular Biology",61821.01,21.22
-Mega-journal,2021–2025,291391,cited_scimago_area,Medicine,26205.49,8.99
-Mega-journal,2021–2025,291391,cited_scimago_area,ISSN not in SCImago,14890,5.11
-Mega-journal,2021–2025,291391,cited_scimago_area,"No ISSN (books, chapters, ...)",12258,4.21
-Mega-journal,2021–2025,291391,cited_scimago_area,Arts and Humanities,10958.85,3.76
-Mega-journal,2021–2025,291391,cited_scimago_area,Neuroscience,10782.16,3.7
-Mega-journal,2021–2025,291391,cited_scimago_area,Social Sciences,3634.5,1.25
-Mega-journal,2021–2025,291391,cited_scimago_area,Psychology,1083.3,0.37
-Mega-journal,2021–2025,291391,cited_scimago_area,"Business, Management and Accounting",385.57,0.13
+Mega-journal,2021–2025,291391,cited_field,Life & Health Sciences,127509.0,43.76
+Mega-journal,2021–2025,291391,cited_field,Natural Sciences & Mathematics,61689.83,21.17
+Mega-journal,2021–2025,291391,cited_field,Multidisciplinary & General,35424.33,12.16
+Mega-journal,2021–2025,291391,cited_field,Engineering & Technology,19432.0,6.67
+Mega-journal,2021–2025,291391,cited_field,ISSN in neither SCImago nor DOAJ,13545,4.65
+Mega-journal,2021–2025,291391,cited_field,"No ISSN (books, chapters, ...)",12258,4.21
+Mega-journal,2021–2025,291391,cited_field,Arts & Humanities,11344.5,3.89
+Mega-journal,2021–2025,291391,cited_field,"Social Sciences (incl. Psychology, Economics, LIS)",6707.33,2.3
+Mega-journal,2021–2025,291391,cited_field,Computer Science,3481.0,1.19
 Mega-journal,2021–2025,291391,cited_dh_level,Mega-journal,46552,15.98
 Mega-journal,2021–2025,291391,cited_dh_level,Marginally,159,0.05
 Mega-journal,2021–2025,291391,cited_dh_level,Exclusively,2,0.0
