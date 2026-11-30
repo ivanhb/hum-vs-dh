@@ -47,11 +47,6 @@ Digital Humanities is often described as an interdisciplinary field, drawing on 
 2. **Citing publications.** Use OpenCitations Meta to select all publications in the selected journals, with their publication year.
 3. **Reference retrieval.** Use the OpenCitations Index to retrieve the works cited by each selected publication.
 4. **Discipline assignment.** Assign a discipline to each cited work through the ISSN of its venue (e.g. Scimago subject areas and categories). Cited works with no usable venue or classification are kept in an explicit *unclassified* category and reported, not silently dropped.
-5. **Indicators.** For each corpus and each time window, compute:
-   - share of references per discipline;
-   - share of references outside the humanities;
-   - diversity indices over the discipline distribution (e.g. Shannon entropy, Simpson index, Rao-Stirling diversity);
-   - H-to-DH and DH-to-H citation flows.
-6. **Temporal analysis.** Compare the indicators across years or multi-year windows, and test trends and group differences statistically.
+5. **Figures, tables, run metadata.** Plotting what humanities and DH journals cite.
 
 The detailed Methodology is described step-by-step in the **humanities_vs_dh_references.ipynb** python notebook file. The scripts to run are stored in the `script/` directory. The results of each step produces in some occasions large files that could not be included in the following repository for data limitation sizes (the repository includes only data samples inside `data/` directory).
